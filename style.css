@@ -85,9 +85,295 @@ body{
     
 }
 
-
-.about{
-    stroke-linecap: butt;
+.hero {
+  --nav: 150px;                      /* your navbar height */
+  position: relative;
+  width: 100%;
+  height: calc(100svh - var(--nav));  /* fills the rest of the screen */
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
 }
 
+.hero-art {
+  position: absolute;
+  right: 9%;
+  bottom: 0;
+  height: 100%;
+  width: auto;                       /* keeps the angel's proportions */
+}
 
+.hero-name {
+  position: relative;
+  z-index: 1;
+  display: block;
+  /* limited by both screen width and height */
+  width: min(72.4%, calc((100svh - var(--nav)) * 1.8));
+  height: auto;
+  margin-left: 8.85%;
+}
+
+.renz {
+  font-family: 'League Spartan', 'Arial Black', sans-serif;
+  font-weight: 900;
+  font-size: 425px;
+  fill: #c11c1a;
+}
+
+.surname {
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 240px;
+  fill: #000;
+}
+
+.surname tspan { fill: #d4583b; }
+
+.hero-line {
+  position: relative;
+  z-index: 1;
+  width: 82.5%;
+  margin: 3% 0 0 8.75%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-line::before,
+.hero-line::after {
+  content: "";
+  height: 3px;
+  background: #d4583b;
+}
+
+.hero-line::before { width: 10.5%; }
+.hero-line::after { flex: 1; }
+
+.hero-line a {
+  width: clamp(36px, 4%, 70px);
+  flex-shrink: 0;
+}
+
+.hero-line img {
+  display: block;
+  width: 100%;
+}
+
+/* Tall or narrow screens: name on top, angel below */
+@media (max-aspect-ratio: 1/1) {
+  .hero {
+    justify-content: flex-start;
+    padding-top: 40px;
+  }
+
+  .hero-name {
+    width: 86%;
+    margin-left: 7%;
+  }
+
+  .hero-line {
+    width: 86%;
+    margin-left: 7%;
+  }
+
+  .hero-art {
+    right: 0;
+    height: 65%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: right bottom;
+  }
+}
+
+.about {
+  width: 82%;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+/* Lines on both sides (reusable) */
+.line-title {
+  display: flex;
+  align-items: center;
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+  color: #c11c1c;
+}
+
+.line-title::before,
+.line-title::after {
+  content: "";
+  height: 3px;
+  background: #d4583b;
+}
+
+.line-title::before {
+  width: 187px;
+}
+
+.line-title::after {
+  flex: 1;
+}
+
+.about-title {
+  font-size: 6rem;
+  margin-bottom: 70px;
+}
+
+/* Paragraphs */
+.about-text {
+  max-width: 1230px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.9rem;
+  line-height: 1.4;
+}
+
+.about-text p {
+  margin-bottom: 43px;
+}
+
+/* Download resume */
+.resume-title {
+  margin-top: 100px;
+  font-size: 2.3rem;
+}
+
+.resume-title::before {
+  width: 169px;
+}
+
+.resume-title a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.resume-title a:hover {
+  opacity: 0.7;
+}
+
+/* Phones and small screens */
+@media (max-width: 900px) {
+  .about-title {
+    font-size: 3.5rem;
+  }
+
+  .about-text {
+    font-size: 1.1rem;
+  }
+
+  .resume-title {
+    font-size: 1.1rem;
+  }
+
+  .line-title::before {
+    width: 30px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eedcc8;
+  font-family: 'Inter', sans-serif;
+}
+
+.projects {
+  width: 82%;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+/* Heading with lines */
+.section-title {
+  display: flex;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 5rem;
+  color: #c11c1c;
+  margin-bottom: 50px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";          /* required, or the line won't show */
+  height: 3px;
+  background: #d4583b;
+}
+
+.section-title::before {
+  width: 137px; 
+            /* short left line */
+}
+
+.section-title::after {
+  flex: 1;              /* right line fills the rest */
+}
+
+/* 2-column layout */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px 48px;       /* row gap, column gap */
+}
+
+/* Boxes */
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+  padding: 15px 48px 25px;
+  border: 1px solid black;
+}
+
+.card h3 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+}
+
+.card p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 1.4rem;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  margin-top: auto;     /* pushes tags to the bottom of the box */
+  padding-top: 20px;
+}
+
+.tags span {
+  min-width: 130px;
+  padding: 7px 14px;
+  background: #d4583b;
+  color: white;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+/* Phones and small screens */
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 3rem;
+  }
+
+  .section-title::before {
+    width: 40px;
+  }
+}
