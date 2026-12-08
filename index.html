@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+   
 
 
   
@@ -16,10 +17,11 @@
 
 <body>
     
+
     <header class="bar">
-        <a href ="#home" class="logo">RD</a>
+        <a href ="index.html#home" class="logo">RD</a>
     
-    <nav class="navbar">
+    <nav class="nav-links" id="nav-links">
     <a class="active" href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
@@ -27,30 +29,24 @@
     </nav>
 
     <a href ="#contact" class="btn">Contact Me</a>
+
+     <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  
     </header>
 
 <main>
     
-    <section class="hero" id="home">
-
-      <section class="hero">
-  <img src="red-angel.png" alt="Red angel with a halo" class="hero-art">
-
-  <svg class="hero-name" viewBox="170 260 1390 500" role="img" aria-label="Renz Del Rosario">
-    <text class="renz" x="178" y="565" textLength="1260" lengthAdjust="spacingAndGlyphs">RENZ</text>
-    <text class="surname" x="170" y="743" textLength="1383" lengthAdjust="spacingAndGlyphs">DEL ROSAR<tspan>i</tspan>O</text>
-  </svg>
-
-  <div class="hero-line">
-    <a href="https://github.com/your-username" aria-label="GitHub">
-      <img src="github_icon.svg" alt="">
-    </a>
-  </div>
+<section class="hero" id="home">
+    <img src="red-angel.png" alt="Red angel with a halo" class="hero-art">
+    <img src="H1.svg" alt="" class="hero-name">
 </section>
    
-</main>
 
-   <section class="about">
+
+<section class="about" id="about">
+
   <h2 class="line-title about-title">about</h2>
 
   <div class="about-text">
@@ -84,8 +80,8 @@
   </div>
 </section>
 
-    <section class="projects">
-        <h2 class = section-title>project</h2>
+<section class="projects" id="projects">
+  <h2 class="section-title">projects</h2>
 
         <div class="project-grid">
 
@@ -126,9 +122,31 @@
   </div>
 </section>
 
+<section class="contact" id="contact">
+  <h2 class="line-title contact-title">contact</h2>
+
+  <div class="contact-body">
+    <p class="touch">get in touch</p>
+
+    <ul class="contact-links">
+      <li><a href="https://github.com/your-username">↗&#xFE0E; github</a></li>
+      <li><a href="mailto:youremail@example.com">↗&#xFE0E; email</a></li>
+      <li><a href="https://instagram.com/your-username">↗&#xFE0E; instagram</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <svg class="footer-name" viewBox="5 0 960 330" role="img" aria-label="Renz Del Rosario">
+    <text class="footer-first" x="8" y="145" textLength="460" lengthAdjust="spacingAndGlyphs">RENZ</text>
+
+    <text class="footer-last" x="0" y="300" textLength="860" lengthAdjust="spacingAndGlyphs">DEL ROSARIO</text>
+</svg>
+  <p class="footer-side">carpe diem</p>
+</footer>
     
 
 
-    
+<script src="script.js"></script>
 </body>
 </html>
