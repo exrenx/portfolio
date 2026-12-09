@@ -19,3 +19,20 @@ navLinks.querySelectorAll('a').forEach((link) => {
   });
 });
 
+// Scroll reveal animation
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+document.querySelectorAll(
+    '.about-title, .about-text, .resume-title, .section-title, .card, .contact-title, .contact-body, .contact-btn'
+).forEach((element) => {
+    element.classList.add('reveal');
+    observer.observe(element);
+});

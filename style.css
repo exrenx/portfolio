@@ -35,18 +35,18 @@ header{
 }
 
 .logo {
-    color: #C11D1A;
-    font-family: 'Gill Sans', sans-serif;
-    font-size: 2rem;
-    font-weight: 800;
-    text-decoration: none;
+  color:#C11D1A;
+  font-family:'Gill Sans ultra bold', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  line-height: 2;
+  padding: 0 10px;
+  font-family: 'Gill Sans', sans-serif;
 }
 
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-}
 
 .nav-links a {
   
@@ -294,10 +294,7 @@ header{
   box-sizing: border-box;
 }
 
-body {
-  background: #eedcc8;
-  font-family: 'Inter', sans-serif;
-}
+
 
 .projects {
   width: 95%;
@@ -442,7 +439,9 @@ body {
     font-size: 1.15rem;
   }
 }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth;
+        
+}
 
 .reveal {
   opacity: 0;
@@ -540,10 +539,6 @@ html { scroll-behavior: smooth; }
     font-size: clamp(1rem, 1.7vw, 2rem);
 }
 
-/* hidden on large screens */
-.menu-btn {
-  display: none;
-}
 
 @media (max-width: 800px) {
 
@@ -692,11 +687,6 @@ section {
     }
 }
 
-
-/* MAIN WEBSITE BACKGROUND */
-
-
-
 .hero,
 .about,
 .projects,
@@ -723,22 +713,7 @@ body::before {
     z-index: -1;
 }
 
-/* ===== HERO cursor effect ===== */
-.hero-name-gl {
-  position: absolute;
-  z-index: 1;               /* above the bg, below the angel (z-index: 2) */
-  pointer-events: none;
-}
-.hero-name.gl-on {
-  opacity: 0;               /* hide the plain <img>, the canvas replaces it */
-}
 
-/* Times New Roman for logo, nav links, and Contact Me button */
-.logo,
-.btn,
-.nav-links a {
-  font-family: 'Times New Roman', Times, serif;
-}
 
 
 
