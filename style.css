@@ -559,12 +559,15 @@ html { scroll-behavior: smooth;
     background: none;
     border: 0;
     cursor: pointer;
+    
   }
 
   .menu-btn span {
+    display: block;
     width: 28px;
     height: 3px;
     background: #c11c1a;
+    border-radius: 2px;
     transition: transform 0.3s, opacity 0.3s;
   }
 
@@ -586,7 +589,7 @@ html { scroll-behavior: smooth;
     gap: 20px;
     padding: 25px 0;
     background: #eedcc8;
-    border-bottom: 1px solid black;
+    border-bottom: 0px solid black;
   }
 
   .nav-links.open { display: flex; }
